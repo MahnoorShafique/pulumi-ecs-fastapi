@@ -1,0 +1,9 @@
+config:
+  aws:region: us-east-2
+  fastapi-ecs-demo:appName: fastapi-ecs-demo
+  fastapi-ecs-demo:appEnv: production
+  fastapi-ecs-demo:awsRegion: us-east-2
+  fastapi-ecs-demo:cpu: "256"
+  fastapi-ecs-demo:memory: "512"
+  fastapi-ecs-demo:desiredCount: "2"
+encryptionsalt: v1:N7J3LJHG8wY=:v1:EZKsHdbPrkPzZITE:Vx+wWwWKVCVcNnNpXalmQ7mjf2rrzw==

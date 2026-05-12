@@ -1,0 +1,9 @@
+name: fastapi-ecs-demo
+runtime:
+  name: python
+  options:
+    virtualenv: venv
+description: FastAPI REST API deployed to ECS Fargate via ECR with an ALB
+
+config:
+  aws:region: us-east-2
