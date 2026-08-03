@@ -177,6 +177,7 @@ ecs-fastapi-app/
     ├── Pulumi.yaml        # Pulumi project definition
     ├── Pulumi.dev.yaml    # Dev stack config (cpu, memory, task count)
     └── requirements.txt   # Pulumi dependencies
+     
 ```
 
 ---
@@ -280,6 +281,7 @@ pulumi stack init dev
 # Deploy
 pulumi preview          # dry run
 pulumi up               # deploy
+pulumi stack export --stack alpha > state.json
 
 # Test
 curl $(pulumi stack output app_url)/health
